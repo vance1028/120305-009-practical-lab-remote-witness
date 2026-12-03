@@ -1,0 +1,153 @@
+{
+  "cells": [
+    {
+      "id": "C1",
+      "panel": "legacy",
+      "instrument": "M7",
+      "stages": [
+        "single",
+        "paired"
+      ]
+    },
+    {
+      "id": "C2",
+      "panel": "tagged",
+      "instrument": "M7",
+      "stages": [
+        "paired"
+      ]
+    },
+    {
+      "id": "C3",
+      "panel": "tagged",
+      "instrument": "M8",
+      "stages": [
+        "single"
+      ]
+    }
+  ],
+  "lab": [
+    {
+      "id": "p1",
+      "cell": "C1",
+      "kind": "panel",
+      "boot": "a1",
+      "seq": 4,
+      "at": 12
+    },
+    {
+      "id": "p2",
+      "cell": "C1",
+      "kind": "panel",
+      "boot": "a2",
+      "seq": 4,
+      "at": 18
+    },
+    {
+      "id": "g1",
+      "cell": "C1",
+      "kind": "robot",
+      "boot": "a1",
+      "at": 13,
+      "state": "ready"
+    },
+    {
+      "id": "g2",
+      "cell": "C2",
+      "kind": "robot",
+      "boot": "x9",
+      "at": 20,
+      "state": "ready",
+      "group": "b-2"
+    }
+  ],
+  "observed": [
+    {
+      "id": "f1",
+      "kind": "witness",
+      "teacher": "T1",
+      "student": "U1",
+      "cell": "C1",
+      "stage": "single",
+      "at": 9
+    },
+    {
+      "id": "f2",
+      "kind": "partial",
+      "teacher": "T1",
+      "student": "U1",
+      "cell": "C1",
+      "stage": "paired",
+      "at": 14
+    },
+    {
+      "id": "f3",
+      "kind": "started",
+      "teacher": "T2",
+      "student": "U2",
+      "cell": "C2",
+      "stage": "paired",
+      "at": 20
+    }
+  ],
+  "passports": [
+    {
+      "id": "c7",
+      "student": "U1",
+      "stages": [
+        "single"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "teacher": "T1",
+      "cells": [
+        "C1"
+      ]
+    },
+    {
+      "teacher": "T2",
+      "cells": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "stage": "advanced",
+      "requires": [
+        "paired",
+        "single"
+      ]
+    }
+  ],
+  "seating": [
+    {
+      "id": "suda",
+      "student": "U1",
+      "cell": "C1",
+      "span": [
+        7,
+        16
+      ]
+    },
+    {
+      "id": "sudb",
+      "student": "U3",
+      "cell": "C1",
+      "span": [
+        16,
+        25
+      ]
+    },
+    {
+      "id": "sudc",
+      "student": "U2",
+      "cell": "C2",
+      "span": [
+        19,
+        30
+      ]
+    }
+  ]
+}
