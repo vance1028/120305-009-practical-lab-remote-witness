@@ -13,7 +13,8 @@ const input = JSON.parse(await readFile(fixture, 'utf8'));
 const stream = "lab";
 
 test('现场资料可以表达相互制约的来件', () => {
-  assert.equal(new Set(input.cells.map(x=>x.instrument)).size,1);
+  assert.equal(input.cells.filter(x=>x.instrument==='M7').length,2);
+  assert.ok(input.cells.some(x=>x.instrument==='M8'&&!x.stages.includes('paired')));
   assert.ok(input.lab.some(x=>x.kind==='panel'&&input.lab.some(y=>y.kind==='panel'&&x.seq===y.seq&&x.boot!==y.boot)));
 });
 
