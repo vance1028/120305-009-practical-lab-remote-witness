@@ -224,6 +224,16 @@
         ]
       ],
       "conversionNeeds": "teacher-bridge"
+    },
+    {
+      "id": "M8",
+      "windows": [
+        [
+          28,
+          33
+        ]
+      ],
+      "purpose": "single-only"
     }
   ],
   "appointments": [
@@ -278,6 +288,20 @@
         25
       ],
       "accepted": true
+    },
+    {
+      "id": "app-U3-next",
+      "student": "U3",
+      "stage": "single",
+      "cell": "C3",
+      "instrument": "M8",
+      "teacher": "T4",
+      "span": [
+        29,
+        31
+      ],
+      "accepted": true,
+      "receipt": "U3-next-28"
     }
   ],
   "stageDurations": {
@@ -335,6 +359,16 @@
           39
         ]
       ]
+    },
+    {
+      "id": "T4",
+      "onsiteSpans": [
+        [
+          28,
+          33
+        ]
+      ],
+      "singleCell": "C3"
     }
   ],
   "decisionPrefix": [
@@ -381,6 +415,39 @@
       "at": 30,
       "receipt": "M7-U2-30",
       "ord": 0
+    },
+    {
+      "at": 28,
+      "kind": "appointment-receipt",
+      "appointment": "app-U3-next",
+      "student": "U3",
+      "signature": "U3-next-28"
+    },
+    {
+      "at": 29,
+      "kind": "appointment-bound",
+      "appointment": "app-U3-next",
+      "student": "U3",
+      "cell": "C3",
+      "instrument": "M8",
+      "teacher": "T4"
+    },
+    {
+      "at": 31,
+      "kind": "completed",
+      "appointment": "app-U3-next",
+      "student": "U3",
+      "teacher": "T4",
+      "stage": "single",
+      "cell": "C3",
+      "instrument": "M8"
+    },
+    {
+      "at": 31,
+      "kind": "instrument-returned",
+      "instrument": "M8",
+      "student": "U3",
+      "receipt": "M8-U3-31"
     }
   ],
   "replays": [
@@ -472,6 +539,13 @@
           "student": "U4",
           "stage": "paired",
           "at": 38
+        },
+        {
+          "at": 38,
+          "kind": "instrument-returned",
+          "instrument": "M9",
+          "student": "U4",
+          "receipt": "M9-U4-return"
         }
       ]
     },
@@ -516,6 +590,13 @@
           "student": "U4",
           "stage": "paired",
           "at": 32
+        },
+        {
+          "at": 32,
+          "kind": "instrument-returned",
+          "instrument": "M9",
+          "student": "U4",
+          "receipt": "M9-U4-return"
         },
         {
           "kind": "advanced-asked",
