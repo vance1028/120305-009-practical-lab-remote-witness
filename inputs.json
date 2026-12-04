@@ -255,7 +255,17 @@
       ],
       "duration": 4,
       "mustStartBy": 28,
-      "agreesDelay": true
+      "agreesDelay": true,
+      "teacher": "T3",
+      "cell": "C4",
+      "originalWindow": [
+        28,
+        32
+      ],
+      "delayedWindow": [
+        34,
+        39
+      ]
     },
     {
       "id": "app-U3",
@@ -376,7 +386,11 @@
             34,
             39
           ],
-          "at": 28
+          "at": 28,
+          "previousWindow": [
+            28,
+            32
+          ]
         },
         {
           "kind": "appointment-bound",
@@ -414,9 +428,38 @@
           "at": 32
         },
         {
+          "kind": "instrument-returned",
+          "instrument": "M9",
+          "at": 32
+        },
+        {
           "kind": "advanced-asked",
           "student": "U1",
+          "at": 33,
+          "id": "adv-u1"
+        },
+        {
+          "kind": "advanced-reservation-accepted",
+          "request": "adv-u1",
+          "student": "U1",
           "at": 33
+        },
+        {
+          "kind": "appointment-bound",
+          "student": "U4",
+          "cell": "C4",
+          "teacher": "T3",
+          "instrument": "M9",
+          "at": 34
+        },
+        {
+          "kind": "completed",
+          "teacher": "T3",
+          "cell": "C4",
+          "instrument": "M9",
+          "student": "U4",
+          "stage": "paired",
+          "at": 38
         }
       ]
     },
@@ -428,7 +471,12 @@
           "student": "U4",
           "cell": "C4",
           "instrument": "M9",
-          "at": 28
+          "at": 28,
+          "teacher": "T3",
+          "window": [
+            28,
+            32
+          ]
         },
         {
           "kind": "received-witness",
@@ -440,12 +488,34 @@
           "student": "U1",
           "cell": "C2",
           "instrument": "M7",
-          "at": 30
+          "at": 30,
+          "teacher": "T2",
+          "window": [
+            30,
+            38
+          ]
+        },
+        {
+          "kind": "completed",
+          "teacher": "T3",
+          "cell": "C4",
+          "instrument": "M9",
+          "student": "U4",
+          "stage": "paired",
+          "at": 32
         },
         {
           "kind": "advanced-asked",
           "student": "U1",
-          "at": 33
+          "at": 33,
+          "id": "adv-u1"
+        },
+        {
+          "kind": "advanced-reservation-waiting",
+          "request": "adv-u1",
+          "student": "U1",
+          "at": 33,
+          "reason": "paired-not-acknowledged"
         },
         {
           "kind": "witness",
@@ -457,9 +527,20 @@
           "at": 38
         },
         {
+          "kind": "instrument-returned",
+          "instrument": "M7",
+          "at": 38
+        },
+        {
           "kind": "qualification-received",
           "student": "U1",
           "qualification": "paired",
+          "at": 39
+        },
+        {
+          "kind": "advanced-reservation-accepted",
+          "request": "adv-u1",
+          "student": "U1",
           "at": 39
         }
       ]
