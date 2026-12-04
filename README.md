@@ -16,3 +16,7 @@ seating 的实际就坐和场次由签到终端提供，时刻为公共演练时
 本地通讯使用 TCP 和逐行 UTF-8 JSON。按流名读取的请求包含 op=read、stream、cursor、size。游标是从 0 开始的数组位置，页长取 1 至 100。替身回复 kind=page、stream、next、end、records。一页读取未推进其他连接，游标不是业务时间。
 
 送入替身的指令包含 op=submit、id 和 data。终端把收到的内容写到自己的标准输出，并回 kind=receipt 及原 id。收讫仅表示消息抵达终端，业务行为及设备结果由对应来件证明。
+
+## 补办业务资料
+
+appointments 为已确认时窗与可接受的重做或迁移。instruments 的 windows 为设备可供实际操作的时段，右端不含；无需更换系统时钟。stageDurations 给两类实操所需时段。witnessBridges 描述新台可接收的见证侧及检查条件，范围只对所列工位及原练习有效。late-witness 同时给实际发生与到达时刻。桥接时原侧见证必须仍能证明原学员与动作，下一次进一步资格只能依据教员确已见证并接受的实物结果。

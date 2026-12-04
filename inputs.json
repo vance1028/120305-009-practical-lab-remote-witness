@@ -24,6 +24,15 @@
       "stages": [
         "single"
       ]
+    },
+    {
+      "id": "C4",
+      "panel": "tagged",
+      "instrument": "M9",
+      "stages": [
+        "paired"
+      ],
+      "qualification": "bridge"
     }
   ],
   "lab": [
@@ -88,6 +97,32 @@
       "cell": "C2",
       "stage": "paired",
       "at": 20
+    },
+    {
+      "id": "f4",
+      "kind": "partial",
+      "teacher": "T1",
+      "student": "U1",
+      "cell": "C1",
+      "stage": "paired",
+      "side": "robot",
+      "group": "a-1",
+      "at": 14,
+      "boot": "a1"
+    },
+    {
+      "id": "f5",
+      "kind": "late-witness",
+      "teacher": "T1",
+      "student": "U1",
+      "cell": "C1",
+      "stage": "paired",
+      "side": "panel",
+      "group": "a-1",
+      "at": 15,
+      "boot": "a1",
+      "documentedSafety": "ready",
+      "receivedAt": 29
     }
   ],
   "passports": [
@@ -119,6 +154,18 @@
         "paired",
         "single"
       ]
+    },
+    {
+      "teacher": "T3",
+      "cells": [
+        "C4"
+      ],
+      "mayUse": [
+        "bridge"
+      ],
+      "calibration": [
+        "M9"
+      ]
     }
   ],
   "seating": [
@@ -147,6 +194,80 @@
       "span": [
         19,
         30
+      ]
+    }
+  ],
+  "instruments": [
+    {
+      "id": "M7",
+      "windows": [
+        [
+          19,
+          30
+        ],
+        [
+          30,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "M9",
+      "windows": [
+        [
+          27,
+          32
+        ]
+      ],
+      "conversionNeeds": "teacher-bridge"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "app-U1",
+      "student": "U1",
+      "stage": "paired",
+      "latestAt": 39,
+      "accepted": true,
+      "mayRepeat": true,
+      "mayMove": true
+    },
+    {
+      "id": "app-U2",
+      "student": "U2",
+      "stage": "paired",
+      "latestAt": 30,
+      "accepted": true,
+      "startedCell": "C2"
+    },
+    {
+      "id": "app-U4",
+      "student": "U4",
+      "stage": "paired",
+      "latestAt": 34,
+      "accepted": true,
+      "requires": [
+        "M9"
+      ]
+    }
+  ],
+  "stageDurations": {
+    "repeatPaired": 8,
+    "bridgePaired": 4
+  },
+  "witnessBridges": [
+    {
+      "from": "C1",
+      "to": "C4",
+      "part": "robot",
+      "requires": [
+        "same-student",
+        "same-action-group",
+        "new-safety-check"
+      ],
+      "validSpan": [
+        27,
+        32
       ]
     }
   ]
