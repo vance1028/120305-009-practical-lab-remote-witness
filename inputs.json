@@ -373,6 +373,14 @@
       "kind": "student-arrived",
       "student": "U4",
       "at": 28
+    },
+    {
+      "kind": "physical-instrument-returned",
+      "student": "U2",
+      "instrument": "M7",
+      "at": 30,
+      "receipt": "M7-U2-30",
+      "ord": 0
     }
   ],
   "replays": [
@@ -390,7 +398,11 @@
           "previousWindow": [
             28,
             32
-          ]
+          ],
+          "receiptBy": "U4",
+          "signature": "u4-move-28",
+          "newLatestStart": 34,
+          "newLatestCompletion": 39
         },
         {
           "kind": "appointment-bound",
@@ -493,7 +505,8 @@
           "window": [
             30,
             38
-          ]
+          ],
+          "ord": 1
         },
         {
           "kind": "completed",
