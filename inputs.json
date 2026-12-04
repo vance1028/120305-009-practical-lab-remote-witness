@@ -217,6 +217,10 @@
         [
           27,
           32
+        ],
+        [
+          34,
+          39
         ]
       ],
       "conversionNeeds": "teacher-bridge"
@@ -248,7 +252,22 @@
       "accepted": true,
       "requires": [
         "M9"
-      ]
+      ],
+      "duration": 4,
+      "mustStartBy": 28,
+      "agreesDelay": true
+    },
+    {
+      "id": "app-U3",
+      "student": "U3",
+      "stage": "single",
+      "cell": "C1",
+      "acceptsTransfer": false,
+      "span": [
+        16,
+        25
+      ],
+      "accepted": true
     }
   ],
   "stageDurations": {
@@ -268,6 +287,181 @@
       "validSpan": [
         27,
         32
+      ]
+    }
+  ],
+  "teachers": [
+    {
+      "id": "T1",
+      "onsiteSpans": [
+        [
+          7,
+          16
+        ]
+      ]
+    },
+    {
+      "id": "T2",
+      "onsiteSpans": [
+        [
+          18,
+          30
+        ],
+        [
+          30,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "T3",
+      "onsiteSpans": [
+        [
+          27,
+          32
+        ],
+        [
+          34,
+          39
+        ]
+      ]
+    }
+  ],
+  "decisionPrefix": [
+    {
+      "kind": "window-available",
+      "cell": "C4",
+      "instrument": "M9",
+      "span": [
+        28,
+        32
+      ],
+      "at": 27
+    },
+    {
+      "kind": "window-available",
+      "cell": "C2",
+      "instrument": "M7",
+      "span": [
+        30,
+        39
+      ],
+      "at": 27
+    },
+    {
+      "kind": "teacher-witness-side",
+      "ref": "f4",
+      "observedAt": 14,
+      "at": 27
+    },
+    {
+      "kind": "student-arrived",
+      "student": "U1",
+      "at": 28
+    },
+    {
+      "kind": "student-arrived",
+      "student": "U4",
+      "at": 28
+    }
+  ],
+  "replays": [
+    {
+      "case": "bridge-first",
+      "after": [
+        {
+          "kind": "agreed-delay",
+          "appointment": "app-U4",
+          "window": [
+            34,
+            39
+          ],
+          "at": 28
+        },
+        {
+          "kind": "appointment-bound",
+          "student": "U1",
+          "cell": "C4",
+          "instrument": "M9",
+          "at": 28
+        },
+        {
+          "kind": "real-safety-check-accepted",
+          "cell": "C4",
+          "student": "U1",
+          "group": "c4-1",
+          "at": 28
+        },
+        {
+          "kind": "received-witness",
+          "ref": "f5",
+          "at": 29
+        },
+        {
+          "kind": "witness",
+          "teacher": "T3",
+          "cell": "C4",
+          "student": "U1",
+          "stage": "paired",
+          "group": "c4-1",
+          "at": 31,
+          "adaptedFrom": "a-1"
+        },
+        {
+          "kind": "qualification-received",
+          "student": "U1",
+          "qualification": "paired",
+          "at": 32
+        },
+        {
+          "kind": "advanced-asked",
+          "student": "U1",
+          "at": 33
+        }
+      ]
+    },
+    {
+      "case": "repeat-later",
+      "after": [
+        {
+          "kind": "appointment-bound",
+          "student": "U4",
+          "cell": "C4",
+          "instrument": "M9",
+          "at": 28
+        },
+        {
+          "kind": "received-witness",
+          "ref": "f5",
+          "at": 29
+        },
+        {
+          "kind": "appointment-bound",
+          "student": "U1",
+          "cell": "C2",
+          "instrument": "M7",
+          "at": 30
+        },
+        {
+          "kind": "advanced-asked",
+          "student": "U1",
+          "at": 33
+        },
+        {
+          "kind": "witness",
+          "teacher": "T2",
+          "cell": "C2",
+          "student": "U1",
+          "stage": "paired",
+          "group": "c2-repeat",
+          "at": 38
+        },
+        {
+          "kind": "qualification-received",
+          "student": "U1",
+          "qualification": "paired",
+          "at": 39
+        }
       ]
     }
   ]
